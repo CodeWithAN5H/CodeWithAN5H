@@ -1,75 +1,123 @@
-<div align="center" style="margin-bottom: 25px;">
-  <table border="0" style="background-color: #0d1117; border-radius: 8px;">
-    <tr>
-      <td align="center" style="padding: 15px; border: 1px solid #00ff66;">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF66&center=true&vcenter=true&width=550&lines=Deep+diving+into+DSA+%26+Python+fundamentals...;Navigating+the+Class+12+%26+JEE+grind...;Setting+up+the+foundations+for+AI%2FML...;Exploring+Linux+%26+building+habits..." alt="Typing SVG" />
-      </td>
-    </tr>
-  </table>
-</div>
+# CodeWithAN5H.github.io
 
+> **Student • Builder • Gamer** — Project showcase for DSA, ML, Linux & Game Dev
 
-# Hi there, I'm Ansh Singh! 👋
+This is the source for my GitHub Pages portfolio site: **[codewithan5h.github.io](https://codewithan5h.github.io)**
 
-> **High School Student (Class 12) & Aspiring AI/ML Engineer**  
-> *Deep diving into Python fundamentals and navigating Linux, while juggling the JEE grind.*
+Built with **Jekyll** + **Chirpy theme** — dark mode first, gamer aesthetic (cyan/green accents).
 
 ---
 
-### 🚀 About Me
+## Structure
 
-| **Core Focus** | **Details** |
-| :--- | :--- |
-| 🎓 **Status** | Class 12 Student (Science / JEE Track) |
-| 🐍 **Learning** | Python Fundamentals & DSA |
-| 🐧 **Environment** | Ubuntu Linux (Dual-Boot) |
-| 🛠️ **Creative Tools** | DaVinci Resolve & OBS Studio |
-| 🎯 **Target** | B.Tech in AI/ML |
-
----
-
-### 🛠️ Tech & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-000000?style=for-the-badge&logo=davinciresolve&logoColor=white)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-  <!-- Native GitHub Contribution Chart -->
-  <img src="https://ghchart.rshah.org/CodeWithAN5H" alt="Ansh's Github Chart" width="100%" />
-
-  <br /><br />
-
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithAN5H&theme=synthwave&hide_border=true" alt="GitHub Streak" />
-
-</div>
+```
+├── _config.yml              # Site configuration
+├── _data/
+│   └── projects.yml         # Project data (single source of truth)
+├── _projects/               # Project collection pages
+├── _posts/                  # Blog posts (future)
+├── assets/
+│   ├── css/custom.css       # Custom theme overrides
+│   ├── js/custom.js         # Custom JavaScript
+│   └── images/              # Avatars, thumbnails, OG image
+├── index.html               # Home page
+├── projects.html            # Filterable project grid
+├── about.html               # Timeline, skills radar, roadmap
+├── contact.html             # Contact form + links
+└── DEPLOYMENT.md            # Deployment guide
+```
 
 ---
 
-### 💬 Random Coding Quote
+## Quick Start
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Quote" />
-</p>
+### Local Development
+
+```bash
+# Prerequisites: Ruby 3.1+, Bundler
+gem install bundler jekyll
+
+# Install dependencies
+bundle install
+
+# Serve locally with live reload
+bundle exec jekyll serve --livereload
+# → http://localhost:4000
+```
+
+### With Docker
+
+```bash
+docker run --rm -v "$PWD:/srv/jekyll" -p 4000:4000 jekyll/jekyll:4 jekyll serve --livereload
+```
 
 ---
 
-### 📫 Connect With Me
+## Adding Projects
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anshsteller/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/alpha_ansh)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshsingh411k@gmail.com)
+1. **Add entry to `_data/projects.yml`** — follow the existing schema
+2. **Create `_projects/your-slug.md`** — front matter matches YAML entry
+3. **Add thumbnail** to `assets/images/your-slug.png` (600×375 recommended)
+4. **Set `featured: true`** for up to 3 projects on home page
 
 ---
 
-<p align="center">
-  <i>⚡ "Consistency beats intensity every single time." — Balancing Class 12 PCM, DSA, and Linux configs.</i>
-</p>
+## Customization
+
+### Colors
+
+Edit CSS custom properties in `assets/css/custom.css`:
+
+```css
+:root {
+  --accent-cyan: #00d4ff;
+  --accent-green: #00ff88;
+  /* ... */
+}
+```
+
+### Content
+
+- **Home hero**: Edit `index.html` front matter / hero section
+- **About page**: Edit `about.html` — timeline, radar data, roadmap
+- **Contact form**: Update Formspree endpoint in `contact.html`
+
+---
+
+## Deployment
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for full instructions.
+
+**TL;DR:**
+
+```bash
+# Push to CodeWithAN5H.github.io repo
+git push origin main
+
+# Enable Pages in Settings → Pages → "Deploy from branch" → main
+# Site lives at https://codewithan5h.github.io
+```
+
+---
+
+## Tech Stack
+
+- **Framework**: Jekyll (native GitHub Pages)
+- **Theme**: [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) v7
+- **Styling**: Custom CSS with CSS variables, glassmorphism, gamer accents
+- **JS**: Vanilla ES6 modules, IntersectionObserver, Chart.js (radar)
+- **Deploy**: GitHub Actions (built-in)
+
+---
+
+## License
+
+MIT License — feel free to fork and customize for your own portfolio.
+
+---
+
+## Connect
+
+- **GitHub**: [@CodeWithAN5H](https://github.com/CodeWithAN5H)
+- **Portfolio**: [codewithan5h.github.io](https://codewithan5h.github.io)
+- **Email**: anshsingh411k@gmail.com

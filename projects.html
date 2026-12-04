@@ -1,0 +1,208 @@
+---
+layout: page
+title: "Projects"
+description: "Filterable project showcase — DSA, ML, Linux, Game Dev, and Utilities"
+permalink: /projects/
+---
+
+<!-- Category Filter -->
+<section class="project-filters" aria-labelledby="filter-title">
+  <h2 id="filter-title" class="visually-hidden">Filter Projects</h2>
+  <div class="filter-tabs" role="tablist" aria-label="Project categories">
+    <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+      All <span class="filter-count" data-count="all"></span>
+    </button>
+    <button class="filter-tab" role="tab" aria-selected="false" data-filter="ML/AI">
+      ML/AI <span class="filter-count" data-count="ML/AI"></span>
+    </button>
+    <button class="filter-tab" role="tab" aria-selected="false" data-filter="DSA/Algo">
+      DSA/Algo <span class="filter-count" data-count="DSA/Algo"></span>
+    </button>
+    <button class="filter-tab" role="tab" aria-selected="false" data-filter="Linux/Tools">
+      Linux/Tools <span class="filter-count" data-count="Linux/Tools"></span>
+    </button>
+    <button class="filter-tab" role="tab" aria-selected="false" data-filter="Game Dev">
+      Game Dev <span class="filter-count" data-count="Game Dev"></span>
+    </button>
+    <button class="filter-tab" role="tab" aria-selected="false" data-filter="Utilities">
+      Utilities <span class="filter-count" data-count="Utilities"></span>
+    </button>
+  </div>
+</section>
+
+<!-- Project Grid -->
+<section class="projects-grid-section" aria-labelledby="projects-grid-title">
+  <h2 id="projects-grid-title" class="visually-hidden">Projects</h2>
+  <div class="project-grid" id="projects-grid">
+    {% assign sorted_projects = site.projects | sort: "date" | reverse %}
+    {% for project in sorted_projects %}
+      <article class="project-card" data-category="{{ project.category }}" data-status="{{ project.status }}">
+        {% if project.thumbnail %}
+        <div class="project-thumbnail">
+          <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.title }}" loading="lazy">
+          <div class="project-overlay">
+            <a href="{{ project.url | relative_url }}" class="btn btn-sm btn-light" aria-label="View {{ project.title }}">
+              <i class="fas fa-external-link-alt me-1"></i>Details
+            </a>
+          </div>
+        </div>
+        {% endif %}
+        <div class="project-content">
+          <div class="project-meta">
+            <span class="project-category">{{ project.category }}</span>
+            <span class="project-status status-{{ project.status }}">{{ project.status | replace: "-", " " | capitalize }}</span>
+          </div>
+          <h3 class="project-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+          <p class="project-tagline">{{ project.tagline }}</p>
+          <div class="project-tech">
+            {% for tech in project.tech limit: 6 %}
+              <span class="tech-badge">{{ tech }}</span>
+            {% endfor %}
+            {% if project.tech.size > 6 %}
+              <span class="tech-badge more">+{{ project.tech.size | minus: 6 }}</span>
+            {% endif %}
+          </div>
+          <div class="project-links">
+            {% if project.links.github %}
+              <a href="{{ project.links.github }}" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            {% endif %}
+            {% if project.links.demo %}
+              <a href="{{ project.links.demo }}" target="_blank" rel="noopener" class="project-link" aria-label="Live Demo">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            {% endif %}
+            {% if project.links.video %}
+              <a href="{{ project.links.video }}" target="_blank" rel="noopener" class="project-link" aria-label="Video">
+                <i class="fab fa-youtube"></i>
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  
+  <!-- No Results Message -->
+  <div class="no-results" id="no-results" hidden>
+    <i class="fas fa-search"></i>
+    <p>No projects match the selected filter.</p>
+  </div>
+</section>
+
+<!-- Project Stats Summary -->
+<section class="project-stats" aria-labelledby="stats-title">
+  <h2 id="stats-title" class="visually-hidden">Project Statistics</h2>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <span class="stat-value" id="stat-total">{{ site.projects | size }}</span>
+      <span class="stat-label">Total Projects</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="stat-completed">{{ site.projects | where: "status", "completed" | size }}</span>
+      <span class="stat-label">Completed</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="stat-in-progress">{{ site.projects | where: "status", "in-progress" | size }}</span>
+      <span class="stat-label">In Progress</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="stat-categories">{{ site.projects | map: "category" | uniq | size }}</span>
+      <span class="stat-label">Categories</span>
+    </div>
+  </div>
+</section>
+
+<!-- Category Breakdown -->
+<section class="category-breakdown" aria-labelledby="breakdown-title">
+  <h2 id="breakdown-title" class="section-title">By Category</h2>
+  <div class="category-list">
+    {% assign categories = site.projects | map: "category" | uniq | sort %}
+    {% for cat in categories %}
+      {% assign count = site.projects | where: "category", cat | size %}
+      <a href="#filter" class="category-item" data-filter="{{ cat }}">
+        <span class="category-name">{{ cat }}</span>
+        <span class="category-count">{{ count }}</span>
+        <div class="category-bar" style="--count: {{ count }}; --max: {{ site.projects | size }}"></div>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const tabs = document.querySelectorAll('.filter-tab');
+  const cards = document.querySelectorAll('.project-card');
+  const noResults = document.getElementById('no-results');
+  const categoryItems = document.querySelectorAll('.category-item');
+  
+  // Update filter counts
+  function updateCounts() {
+    const categories = [...new Set(Array.from(cards).map(c => c.dataset.category))];
+    categories.forEach(cat => {
+      const count = Array.from(cards).filter(c => c.dataset.category === cat).length;
+      const el = document.querySelector(`[data-count="${cat}"]`);
+      if (el) el.textContent = ` (${count})`;
+    });
+    const allCount = cards.length;
+    const allEl = document.querySelector('[data-count="all"]');
+    if (allEl) allEl.textContent = ` (${allCount})`;
+  }
+  
+  // Filter function
+  function filterProjects(category) {
+    let visible = 0;
+    cards.forEach(card => {
+      const match = category === 'all' || card.dataset.category === category;
+      card.style.display = match ? 'flex' : 'none';
+      card.hidden = !match;
+      if (match) visible++;
+    });
+    noResults.hidden = visible > 0;
+    updateActiveTab(category);
+  }
+  
+  function updateActiveTab(category) {
+    tabs.forEach(tab => {
+      const isActive = tab.dataset.filter === category;
+      tab.classList.toggle('active', isActive);
+      tab.setAttribute('aria-selected', isActive);
+    });
+  }
+  
+  // Tab click handlers
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => filterProjects(tab.dataset.filter));
+  });
+  
+  // Category item click handlers
+  categoryItems.forEach(item => {
+    item.addEventListener('click', (e) => {
+      e.preventDefault();
+      filterProjects(item.dataset.filter);
+      // Scroll to filter tabs
+      document.querySelector('.project-filters').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+  
+  // Keyboard navigation for tabs
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('keydown', (e) => {
+      let target = null;
+      if (e.key === 'ArrowRight') target = tabs[(i + 1) % tabs.length];
+      if (e.key === 'ArrowLeft') target = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === 'Home') target = tabs[0];
+      if (e.key === 'End') target = tabs[tabs.length - 1];
+      if (target) {
+        e.preventDefault();
+        target.focus();
+        target.click();
+      }
+    });
+  });
+  
+  // Initialize counts
+  updateCounts();
+});
+</script>

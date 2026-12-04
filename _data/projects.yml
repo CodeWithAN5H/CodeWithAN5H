@@ -1,0 +1,176 @@
+# Project Data — Single source of truth for all projects
+# Add your real projects here. Each entry generates a project page and feeds the grids.
+
+- slug: dsa-visualizer
+  title: "DSA Visualizer"
+  tagline: "Interactive algorithm visualizer for sorting, searching & graph algorithms"
+  description: |
+    A web-based visualizer built with Python (backend) and React (frontend) that animates
+    classic algorithms step-by-step. Supports sorting (bubble, merge, quick, heap), searching
+    (binary, DFS, BFS), and graph algorithms (Dijkstra, A*, MST). Built to strengthen my own
+    DSA understanding and help others learn visually.
+
+    **Key features:**
+    - Step-through animation with speed control
+    - Code highlighting synced with visualization
+    - Complexity analysis panel (time/space)
+    - Custom input arrays/graphs
+    - Dark/light theme with keyboard shortcuts
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - Python
+    - FastAPI
+    - React
+    - TypeScript
+    - Tailwind CSS
+    - WebSocket
+  category: "DSA/Algo"
+  featured: true
+  links:
+    github: "https://github.com/CodeWithAN5H/dsa-visualizer"
+    demo: "https://dsa-visualizer.vercel.app"
+  status: "in-progress"
+  date: 2025-08-15
+
+- slug: linux-dotfiles
+  title: "Linux Dotfiles & Rice"
+  tagline: "Personal Arch/Ubuntu config with Hyprland, Waybar, Rofi & Neovim"
+  description: |
+    My daily-driver Linux configuration managed with GNU Stow. Features a keyboard-centric
+    Hyprland setup with dynamic workspaces, custom Waybar modules (system stats, media, workspace),
+    Rofi app launcher with calculator/emoji/clipboard, and a full Neovim IDE config (LSP, DAP, Treesitter).
+
+    **Includes:**
+    - Hyprland: gaps, animations, window rules, scratches
+    - Waybar: JSONC config with custom modules (pacman updates, battery, bluetooth)
+    - Neovim: Lazy.nvim, LSP for Python/Rust/Lua, debugging, Git integration
+    - Shell: Fish with Starship prompt, useful aliases/functions
+    - Scripts: hyprpicker, grimblast, wlogout, brightness/audio controls
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - Hyprland
+    - Waybar
+    - Rofi
+    - Neovim
+    - Fish
+    - Lua
+    - Bash
+  category: "Linux/Tools"
+  featured: true
+  links:
+    github: "https://github.com/CodeWithAN5H/dotfiles"
+    video: "https://youtube.com/@anshsteller"
+  status: "completed"
+  date: 2025-06-20
+
+- slug: ml-scratch
+  title: "ML from Scratch"
+  tagline: "Neural networks, optimizers & autograd implemented in pure NumPy"
+  description: |
+    Educational implementation of core ML concepts without PyTorch/TensorFlow. Built to
+    deeply understand backpropagation, automatic differentiation, and optimization algorithms.
+    Includes a micro-framework (`micrograd`-style) with dynamic computational graphs.
+
+    **Implemented:**
+    - Autograd engine (Value class, topological sort, backward pass)
+    - Layers: Linear, Conv2D, Embedding, LayerNorm, Dropout
+    - Activations: ReLU, GELU, SiLU, Softmax, Multi-head Attention
+    - Optimizers: SGD, Adam, AdamW, RMSprop with weight decay
+    - Losses: CrossEntropy, MSE, BCE, Label Smoothing
+    - Training loop with logging, checkpointing, mixed precision
+    - Mini GPT-2 clone (~10M params) trained on TinyStories
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - Python
+    - NumPy
+    - Matplotlib
+    - Jupyter
+  category: "ML/AI"
+  featured: true
+  links:
+    github: "https://github.com/CodeWithAN5H/ml-from-scratch"
+    demo: "https://github.com/CodeWithAN5H/ml-from-scratch/blob/main/notebooks/gpt2-tinystories.ipynb"
+  status: "in-progress"
+  date: 2025-09-01
+
+- slug: game-dev-prototypes
+  title: "Game Dev Prototypes"
+  tagline: "Small Unity/Godot experiments: physics, procedural gen, shaders"
+  description: |
+    Collection of weekend game jam prototypes and technical experiments. Focus on
+    learning game architecture, graphics programming, and engine internals.
+
+    **Prototypes:**
+    - **Procedural Platformer** (Godot 4): Infinite runner with chunk-based terrain generation, noise-based biomes, parallax backgrounds
+    - **Shader Lab** (Unity URP): Collection of screen-space effects — outline, dissolve, hologram, water, portal shaders with Shader Graph & HLSL
+    - **ECS Physics Sandbox** (Unity DOTS): Burst-compiled physics with thousands of entities, job system, collision detection
+    - **Dialogue System** (Godot): Node-based dialogue editor with variables, conditions, branching, Yarn Spinner integration
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - Godot 4
+    - GDScript
+    - Unity
+    - C#
+    - HLSL
+    - Shader Graph
+    - DOTS/ECS
+  category: "Game Dev"
+  featured: false
+  links:
+    github: "https://github.com/CodeWithAN5H/game-dev-prototypes"
+  status: "in-progress"
+  date: 2025-07-10
+
+- slug: cli-tools
+  title: "CLI Productivity Tools"
+  tagline: "Custom terminal utilities for developer workflow automation"
+  description: |
+    Small focused CLI tools written in Python/Rust to solve recurring friction in my workflow.
+    Each tool does one thing well and composes with standard Unix pipes.
+
+    **Tools:**
+    - `gh-pr`: Interactive PR creator with template selection, base branch detection, draft toggle
+    - `dsa-gen`: Generates DSA practice problems with constraints, starter code, test cases
+    - `rice-mgr`: Dotfile symlink manager with profiles (laptop/desktop/server), dry-run, rollback
+    - `yt-dl-wrap`: yt-dlp wrapper with sponsorblock, metadata embedding, playlist handling
+    - `commit-ai`: AI-assisted commit messages from staged diff (local Ollama or API)
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - Python
+    - Rust
+    - Click
+    - Clap
+    - Rich/Textual
+  category: "Utilities"
+  featured: false
+  links:
+    github: "https://github.com/CodeWithAN5H/cli-tools"
+  status: "completed"
+  date: 2025-05-01
+
+- slug: cp-template
+  title: "Competitive Programming Template"
+  tagline: "C++17 template with fast I/O, data structures, algorithms, math utils"
+  description: |
+    Battle-tested CP template for Codeforces/AtCoder. Optimized for speed and readability.
+    Includes custom allocator, modular arithmetic, graph algorithms, geometry, string algorithms,
+    and debugging macros. Single header + modular includes.
+
+    **Highlights:**
+    - Fast I/O (custom buffered reader/writer)
+    - Policy-based data structures (ordered_set, ordered_map)
+    - Graph: Dijkstra, Bellman-Ford, SCC, 2-SAT, Dinic, Hungarian
+    - Math: FFT, NTT, combinatorics, number theory, linear algebra
+    - Strings: Z-function, KMP, Manacher, Suffix Array, Aho-Corasick
+    - Geometry: Point, Line, Circle, Polygon, Convex Hull, Rotating Calipers
+    - Debug: pretty-print containers, colorized output, benchmark macros
+  thumbnail: "/assets/images/project-placeholder.svg"
+  tech:
+    - C++17
+    - CMake
+  category: "DSA/Algo"
+  featured: false
+  links:
+    github: "https://github.com/CodeWithAN5H/cp-template"
+  status: "completed"
+  date: 2024-12-01

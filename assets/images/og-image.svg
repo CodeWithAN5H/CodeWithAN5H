@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#00ff88"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e6edf3"/>
+      <stop offset="100%" style="stop-color:#8b949e"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#30363d" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Decorative geometric shapes -->
+  <circle cx="150" cy="150" r="80" fill="url(#accentGrad)" fill-opacity="0.05" filter="url(#glow)"/>
+  <circle cx="1050" cy="480" r="100" fill="url(#accentGrad)" fill-opacity="0.05" filter="url(#glow)"/>
+  
+  <!-- Hexagon accent -->
+  <polygon points="600,100 700,160 700,280 600,340 500,280 500,160" 
+           fill="none" stroke="url(#accentGrad)" stroke-width="2" fill-opacity="0.1" filter="url(#glow)"/>
+  
+  <!-- Main text -->
+  <text x="600" y="260" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif"
+        font-size="64" font-weight="800" fill="url(#textGrad)" letter-spacing="-2px">
+    CodeWithAN5H
+  </text>
+  
+  <!-- Tagline -->
+  <text x="600" y="340" text-anchor="middle" dominant-baseline="middle"
+        font-family="'JetBrains Mono', 'Fira Code', monospace"
+        font-size="24" font-weight="500" fill="url(#accentGrad)" filter="url(#glow)">
+    Student • Builder • Gamer
+  </text>
+  
+  <!-- Description -->
+  <text x="600" y="410" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Inter', sans-serif"
+        font-size="20" fill="#8b949e" font-weight="400">
+    DSA • ML • Linux • Game Dev
+  </text>
+  
+  <!-- Code brackets -->
+  <text x="600" y="500" text-anchor="middle" dominant-baseline="middle"
+        font-family="'JetBrains Mono', monospace"
+        font-size="48" font-weight="700" fill="url(#accentGrad)" filter="url(#glow)">
+    &lt; / &gt;
+  </text>
+  
+  <!-- Bottom links -->
+  <text x="600" y="580" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Inter', sans-serif"
+        font-size="16" fill="#6e7681">
+    github.com/CodeWithAN5H  •  codewithan5h.github.io
+  </text>
+</svg>

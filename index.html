@@ -1,0 +1,180 @@
+---
+layout: home
+title: "CodeWithAN5H"
+description: "Student • Builder • Gamer — Project showcase for DSA, ML, Linux & Game Dev"
+---
+
+<!-- Hero Section -->
+<section class="hero-section" aria-labelledby="hero-title">
+  <div class="hero-content">
+    <h1 id="hero-title" class="hero-title">
+      <span class="hero-name">CodeWithAN5H</span>
+      <span class="hero-tagline">Student • Builder • Gamer</span>
+    </h1>
+    <p class="hero-description">
+      Deep diving into DSA & Python fundamentals. Navigating Linux & building habits.
+      Setting up foundations for AI/ML. Exploring Game Dev.
+    </p>
+    <div class="hero-actions">
+      <a href="/projects/" class="btn btn-primary" aria-label="View Projects">
+        <i class="fas fa-folder-open me-2"></i>View Projects
+      </a>
+      <a href="https://github.com/CodeWithAN5H" class="btn btn-secondary" aria-label="GitHub Profile" target="_blank" rel="noopener">
+        <i class="fab fa-github me-2"></i>GitHub
+      </a>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="floating-cards">
+      <div class="float-card" data-tech="Python"></div>
+      <div class="float-card" data-tech="C++"></div>
+      <div class="float-card" data-tech="Linux"></div>
+      <div class="float-card" data-tech="ML"></div>
+      <div class="float-card" data-tech="Godot"></div>
+      <div class="float-card" data-tech="Rust"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Projects -->
+<section class="featured-projects" aria-labelledby="featured-title">
+  <div class="section-header">
+    <h2 id="featured-title" class="section-title">Featured Projects</h2>
+    <a href="/projects/" class="section-link">View All <i class="fas fa-arrow-right ms-1"></i></a>
+  </div>
+  <div class="project-grid" id="featured-grid">
+    {% assign featured = site.projects | where: "featured", true | sort: "date" | reverse %}
+    {% for project in featured limit: 3 %}
+      <article class="project-card" data-category="{{ project.category }}">
+        {% if project.thumbnail %}
+        <div class="project-thumbnail">
+          <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.title }}" loading="lazy">
+          <div class="project-overlay">
+            <a href="{{ project.url | relative_url }}" class="btn btn-sm btn-light" aria-label="View {{ project.title }}">
+              <i class="fas fa-external-link-alt me-1"></i>Details
+            </a>
+          </div>
+        </div>
+        {% endif %}
+        <div class="project-content">
+          <div class="project-meta">
+            <span class="project-category">{{ project.category }}</span>
+            <span class="project-status status-{{ project.status }}">{{ project.status | replace: "-", " " | capitalize }}</span>
+          </div>
+          <h3 class="project-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+          <p class="project-tagline">{{ project.tagline }}</p>
+          <div class="project-tech">
+            {% for tech in project.tech limit: 5 %}
+              <span class="tech-badge">{{ tech }}</span>
+            {% endfor %}
+            {% if project.tech.size > 5 %}
+              <span class="tech-badge more">+{{ project.tech.size | minus: 5 }}</span>
+            {% endif %}
+          </div>
+          <div class="project-links">
+            {% if project.links.github %}
+              <a href="{{ project.links.github }}" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            {% endif %}
+            {% if project.links.demo %}
+              <a href="{{ project.links.demo }}" target="_blank" rel="noopener" class="project-link" aria-label="Live Demo">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            {% endif %}
+            {% if project.links.video %}
+              <a href="{{ project.links.video }}" target="_blank" rel="noopener" class="project-link" aria-label="Video">
+                <i class="fab fa-youtube"></i>
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Stats / Skills Preview -->
+<section class="skills-preview" aria-labelledby="skills-title">
+  <h2 id="skills-title" class="section-title">Tech Stack</h2>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3><i class="fas fa-code me-2"></i>Languages</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">C++17</span>
+        <span class="skill-tag">Rust</span>
+        <span class="skill-tag">C#</span>
+        <span class="skill-tag">GDScript</span>
+        <span class="skill-tag">TypeScript</span>
+        <span class="skill-tag">Lua</span>
+        <span class="skill-tag">Bash/Fish</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3><i class="fas fa-cubes me-2"></i>Frameworks & Engines</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">FastAPI</span>
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">Godot 4</span>
+        <span class="skill-tag">Unity (URP/DOTS)</span>
+        <span class="skill-tag">NumPy</span>
+        <span class="skill-tag">Tailwind CSS</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3><i class="fas fa-tools me-2"></i>Tools & Platforms</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Linux (Arch/Ubuntu)</span>
+        <span class="skill-tag">Hyprland</span>
+        <span class="skill-tag">Neovim</span>
+        <span class="skill-tag">Git/GitHub</span>
+        <span class="skill-tag">Docker</span>
+        <span class="skill-tag">CMake</span>
+        <span class="skill-tag">Ollama</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3><i class="fas fa-brain me-2"></i>Learning Focus</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">DSA / Algorithms</span>
+        <span class="skill-tag">ML / Deep Learning</span>
+        <span class="skill-tag">Systems Programming</span>
+        <span class="skill-tag">Graphics / Shaders</span>
+        <span class="skill-tag">Game Architecture</span>
+        <span class="skill-tag">Compiler Basics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Activity / CTA -->
+<section class="cta-section" aria-labelledby="cta-title">
+  <h2 id="cta-title" class="section-title">Currently Building</h2>
+  <div class="cta-cards">
+    <div class="cta-card">
+      <div class="cta-icon"><i class="fas fa-brain"></i></div>
+      <h3>ML from Scratch</h3>
+      <p>Implementing transformers, optimizers, and autograd in pure NumPy. Training a mini GPT-2 on TinyStories.</p>
+      <a href="/projects/ml-scratch/" class="cta-link">Follow Progress <i class="fas fa-arrow-right ms-1"></i></a>
+    </div>
+    <div class="cta-card">
+      <div class="cta-icon"><i class="fas fa-gamepad"></i></div>
+      <h3>Game Dev Prototypes</h3>
+      <p>Weekend experiments in Godot 4 and Unity DOTS: procedural generation, ECS physics, shader effects.</p>
+      <a href="/projects/game-dev-prototypes/" class="cta-link">Explore <i class="fas fa-arrow-right ms-1"></i></a>
+    </div>
+    <div class="cta-card">
+      <div class="cta-icon"><i class="fas fa-terminal"></i></div>
+      <h3>CLI Tools</h3>
+      <p>Building developer utilities in Rust and Python: PR automation, DSA generators, dotfile manager.</p>
+      <a href="/projects/cli-tools/" class="cta-link">View Tools <i class="fas fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer CTA -->
+<section class="footer-cta">
+  <p>Want to collaborate or have questions?</p>
+  <a href="/contact/" class="btn btn-primary">Get in Touch</a>
+</section>

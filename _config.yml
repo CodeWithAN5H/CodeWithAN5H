@@ -1,3 +1,226 @@
-remote_theme: pages-themes/hacker@v0.2.0
+# Site settings
+title: CodeWithAN5H
+description: "Student • Builder • Gamer — Project showcase for DSA, ML, Linux & Game Dev"
+lang: en
+timezone: Asia/Kolkata
+
+# URL
+url: "https://codewithan5h.github.io"
+baseurl: ""
+github:
+  username: CodeWithAN5H
+  repository: CodeWithAN5H.github.io
+
+# Theme
+remote_theme: cotes2020/jekyll-theme-chirpy
 plugins:
   - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-archives
+  - jekyll-include-cache
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Pagination
+paginate: 10
+paginate_path: "/page:num/"
+
+# Markdown
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+# SEO & Social
+twitter:
+  username: CodeWithAN5H
+social:
+  name: Ansh Singh
+  links:
+    - https://github.com/CodeWithAN5H
+    - https://discord.com/users/alpha_ansh
+    - mailto:anshsingh411k@gmail.com
+
+google_site_verification: ""
+bing_site_verification: ""
+
+# Theme preferences
+theme_mode: dark  # dark | light
+theme_color: ""
+# accent_color: ""  # Let custom CSS handle this
+
+# PWA
+pwa:
+  enabled: true
+  manifest:
+    name: CodeWithAN5H
+    short_name: AN5H
+    description: "Student • Builder • Gamer — Project showcase"
+    theme_color: "#0d1117"
+    background_color: "#0d1117"
+
+# Analytics (optional - add your ID)
+# google_analytics: G-XXXXXXXXXX
+# plausible: ""
+
+# Comments (optional)
+# giscus:
+#   repo: CodeWithAN5H/CodeWithAN5H.github.io
+#   repo_id: ""
+#   category: "Announcements"
+#   category_id: ""
+#   mapping: pathname
+#   strict: 0
+#   reactions_enabled: 1
+#   emit_metadata: 0
+#   input_position: bottom
+#   theme: preferred_color_scheme
+#   lang: en
+#   crossorigin: anonymous
+
+# Build settings
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+  - .github
+  - README.md
+  - LICENSE
+  - CNAME
+  - .kilo
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: project
+      author: Ansh Singh
+      toc: true
+      comments: false
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      author: Ansh Singh
+      toc: true
+      comments: true
+  - scope:
+      path: "assets"
+    values:
+      cache_control: "public, max-age=31536000"
+
+# Chirpy specific
+chirpy:
+  # Avatar
+  avatar: /assets/images/avatar.svg
+  # Favicon
+  favicon: /assets/images/favicon.svg
+  # Social preview image (1200x630)
+  social_preview_image: /assets/images/og-image.svg
+
+  # Navbar
+  navbar:
+    enable: true
+    sticky: true
+    show_title: true
+    show_search: true
+
+  # Sidebar
+  sidebar:
+    enable: true
+    toc: true
+
+  # Footer
+  footer:
+    since: 2025
+    copyright:
+      name: CodeWithAN5H
+      link: https://github.com/CodeWithAN5H
+
+  # Home page
+  home:
+    hero:
+      enable: true
+      title: "CodeWithAN5H"
+      tagline: "Student • Builder • Gamer"
+      description: "Deep diving into DSA & Python fundamentals. Navigating Linux & building habits. Setting up foundations for AI/ML. Exploring Game Dev."
+      actions:
+        - label: "View Projects"
+          url: "/projects/"
+          icon: "fas fa-folder-open"
+        - label: "GitHub"
+          url: "https://github.com/CodeWithAN5H"
+          icon: "fab fa-github"
+    featured_projects:
+      enable: true
+      limit: 3
+      title: "Featured Projects"
+
+  # Project page
+  project:
+    enable: true
+    show_tags: true
+    show_categories: true
+    show_date: true
+
+  # Pagination
+  pagination:
+    enable: true
+
+  # Search
+  search:
+    enable: true
+    provider: "local"  # local | algolia
+
+  # Related posts
+  related_posts:
+    enable: true
+    limit: 3
+
+  # Syntax highlighting
+  syntax_highlighting:
+    theme: "monokai"
+
+  # Custom CSS/JS
+  custom_css: "/assets/css/custom.css"
+  custom_js: "/assets/js/custom.js"
+
+# Jekyll Archives
+jekyll-archives:
+  enabled:
+    - categories
+    - tags
+  layout: archive
+  permalinks:
+    category: "/categories/:name/"
+    tag: "/tags/:name/"
+
+# Compress HTML
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
