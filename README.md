@@ -1,123 +1,87 @@
-# CodeWithAN5H.github.io
+<div align="center" style="margin-bottom: 25px;">
+  <table border="0" style="background-color: #0d1117; border-radius: 8px;">
+    <tr>
+      <td align="center" style="padding: 15px; border: 1px solid #00ff88;">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF88&center=true&vcenter=true&width=550&lines=Building+DSA+visualizers+from+scratch...;Implementing+ML+transformers+in+NumPy...;Ricing+Linux+with+Hyprland+%26+Neovim...;Prototyping+games+in+Godot+4+%26+Unity+DOTS...;Automating+workflows+with+Rust+%26+Python+CLIs..." alt="Typing SVG" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-> **Student • Builder • Gamer** — Project showcase for DSA, ML, Linux & Game Dev
+# Hi, I'm Ansh Singh 👋
 
-This is the source for my GitHub Pages portfolio site: **[codewithan5h.github.io](https://codewithan5h.github.io)**
-
-Built with **Jekyll** + **Chirpy theme** — dark mode first, gamer aesthetic (cyan/green accents).
-
----
-
-## Structure
-
-```
-├── _config.yml              # Site configuration
-├── _data/
-│   └── projects.yml         # Project data (single source of truth)
-├── _projects/               # Project collection pages
-├── _posts/                  # Blog posts (future)
-├── assets/
-│   ├── css/custom.css       # Custom theme overrides
-│   ├── js/custom.js         # Custom JavaScript
-│   └── images/              # Avatars, thumbnails, OG image
-├── index.html               # Home page
-├── projects.html            # Filterable project grid
-├── about.html               # Timeline, skills radar, roadmap
-├── contact.html             # Contact form + links
-└── DEPLOYMENT.md            # Deployment guide
-```
+> **Student (Class 12) • Builder • Gamer** — Deep diving into DSA, ML, Linux & Game Dev
 
 ---
 
-## Quick Start
+## 🚀 Pinned Projects
 
-### Local Development
+| Project | Description | Tech | Status |
+|---------|-------------|------|--------|
+| **[DSA Visualizer](https://github.com/CodeWithAN5H/dsa-visualizer)** | Interactive algorithm visualizer for sorting, searching & graph algorithms with step-through animation | `Python` `FastAPI` `React` `TypeScript` `WebSocket` | 🟡 In Progress |
+| **[Linux Dotfiles](https://github.com/CodeWithAN5H/dotfiles)** | Personal Arch/Ubuntu rice: Hyprland, Waybar, Rofi, Neovim IDE — managed with GNU Stow | `Hyprland` `Waybar` `Neovim` `Fish` `Lua` | ✅ Completed |
+| **[ML from Scratch](https://github.com/CodeWithAN5H/ml-from-scratch)** | Neural nets, autograd, optimizers & transformers in pure NumPy — mini GPT-2 on TinyStories | `Python` `NumPy` `Jupyter` | 🟡 In Progress |
 
-```bash
-# Prerequisites: Ruby 3.1+, Bundler
-gem install bundler jekyll
-
-# Install dependencies
-bundle install
-
-# Serve locally with live reload
-bundle exec jekyll serve --livereload
-# → http://localhost:4000
-```
-
-### With Docker
-
-```bash
-docker run --rm -v "$PWD:/srv/jekyll" -p 4000:4000 jekyll/jekyll:4 jekyll serve --livereload
-```
+[**View All Projects →**](https://codewithan5h.github.io/projects/)
 
 ---
 
-## Adding Projects
+## 🛠️ Tech Stack
 
-1. **Add entry to `_data/projects.yml`** — follow the existing schema
-2. **Create `_projects/your-slug.md`** — front matter matches YAML entry
-3. **Add thumbnail** to `assets/images/your-slug.png` (600×375 recommended)
-4. **Set `featured: true`** for up to 3 projects on home page
+**Languages**  
+`Python` `C++17` `Rust` `TypeScript` `GDScript` `C#` `Lua` `Bash/Fish`
 
----
+**Frameworks & Engines**  
+`FastAPI` `React` `Godot 4` `Unity (URP/DOTS)` `NumPy` `Tailwind CSS`
 
-## Customization
+**Tools & Platforms**  
+`Linux (Arch/Ubuntu)` `Hyprland` `Neovim` `Git/GitHub` `Docker` `CMake` `Ollama`
 
-### Colors
-
-Edit CSS custom properties in `assets/css/custom.css`:
-
-```css
-:root {
-  --accent-cyan: #00d4ff;
-  --accent-green: #00ff88;
-  /* ... */
-}
-```
-
-### Content
-
-- **Home hero**: Edit `index.html` front matter / hero section
-- **About page**: Edit `about.html` — timeline, radar data, roadmap
-- **Contact form**: Update Formspree endpoint in `contact.html`
+**Learning Focus**  
+`DSA/Algorithms` `ML/Deep Learning` `Systems Programming` `Graphics/Shaders` `Game Architecture`
 
 ---
 
-## Deployment
+## 📊 GitHub Stats
 
-See [DEPLOYMENT.md](DEPLOYMENT.md) for full instructions.
-
-**TL;DR:**
-
-```bash
-# Push to CodeWithAN5H.github.io repo
-git push origin main
-
-# Enable Pages in Settings → Pages → "Deploy from branch" → main
-# Site lives at https://codewithan5h.github.io
-```
+<div align="center">
+  <img src="https://ghchart.rshah.org/CodeWithAN5H" alt="GitHub Contributions" width="100%" />
+  <br /><br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithAN5H&theme=synthwave&hide_border=true" alt="GitHub Streak" />
+</div>
 
 ---
 
-## Tech Stack
+## 🎯 Current Focus
 
-- **Framework**: Jekyll (native GitHub Pages)
-- **Theme**: [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) v7
-- **Styling**: Custom CSS with CSS variables, glassmorphism, gamer accents
-- **JS**: Vanilla ES6 modules, IntersectionObserver, Chart.js (radar)
-- **Deploy**: GitHub Actions (built-in)
-
----
-
-## License
-
-MIT License — feel free to fork and customize for your own portfolio.
+- 🧠 **ML from Scratch** — Building autograd, flash attention, training transformers in NumPy
+- 🎮 **Game Dev Prototypes** — ECS physics, procedural generation, shader effects in Godot/Unity
+- ⌨️ **CLI Tools** — Rust/Python utilities for developer productivity (PR automation, DSA generators)
+- 📚 **Advanced DSA** — Graph algorithms, DP optimization, competitive programming (CF 1800+)
 
 ---
 
-## Connect
+## 📫 Connect
 
-- **GitHub**: [@CodeWithAN5H](https://github.com/CodeWithAN5H)
-- **Portfolio**: [codewithan5h.github.io](https://codewithan5h.github.io)
-- **Email**: anshsingh411k@gmail.com
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeWithAN5H)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/alpha_ansh)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshsingh411k@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@anshsteller)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anshsingh411k)
+
+---
+
+## 🌐 Portfolio
+
+**Full project showcase:** [codewithan5h.github.io](https://codewithan5h.github.io)
+
+---
+
+<p align="center">
+  <i>⚡ "Consistency beats intensity every single time." — Balancing Class 12, DSA, ML, Linux, and Game Dev.</i>
+</p>
+
+<!-- 
+  Tip: This README is generated from the main portfolio site.
+  Source: https://github.com/CodeWithAN5H/CodeWithAN5H.github.io
+-->
