@@ -31,3 +31,10 @@ PROFILE_README.md
 # Temporary files
 *.tmp
 *.temp
+# Secrets & local files
+.env
+.env.local
+*.token
+__pycache__/
+*.pyc
+.vercel/

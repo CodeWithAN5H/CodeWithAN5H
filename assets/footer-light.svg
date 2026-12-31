@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 112" width="820" height="112" role="img" aria-label="Drifting Cosmic Footer Wave">
+  <defs>
+    <clipPath id="ftc_light"><rect width="820" height="112" rx="12"/></clipPath>
+    <style>
+      @keyframes wd { 0% { transform: translateX(0); } 100% { transform: translateX(-410px); } }
+      .w1 { animation: wd 10s linear infinite; }
+      .w2 { animation: wd 15s linear infinite reverse; }
+      @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#ftc_light)">
+    <rect width="820" height="112" fill="#eef6fd"/>
+    <g class="w1" opacity="0.24"><path d="M0,58 C102,28 205,88 308,58 C410,28 512,88 615,58 C718,28 820,88 922,58 C1025,28 1128,88 1230,58 L1230,112 L0,112 Z" fill="#0284c7"/></g>
+    <g class="w2" opacity="0.18"><path d="M0,68 C102,92 205,38 308,68 C410,92 512,38 615,68 C718,92 820,38 922,68 C1025,92 1128,38 1230,68 L1230,112 L0,112 Z" fill="#4f46e5"/></g>
+    <text x="410" y="34" text-anchor="middle" fill="#0f172a" font-size="13" font-style="italic" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">&quot;Good code reads like clarity; great edits feel effortless.&quot;</text>
+    <text x="410" y="54" text-anchor="middle" fill="#0284c7" font-size="10.5" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">DAILY COSMIC BYTE · ROTATES VIA GITHUB ACTIONS</text>
+    <text x="410" y="92" text-anchor="middle" fill="#64748b" font-size="11" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">THANKS FOR VISITING · KEEP LEARNING &amp; SHIPPING</text>
+    <rect x="0.5" y="0.5" width="819" height="111" rx="11.5" fill="none" stroke="#cbd8e6"/>
+  </g>
+</svg>

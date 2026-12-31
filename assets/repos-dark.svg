@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 238" width="820" height="238" role="img" aria-label="Featured Repositories">
+  <defs>
+    <style>
+      @keyframes sh { 0% { transform: translateX(-160px); } 100% { transform: translateX(460px); } }
+      .shimmer { animation: sh 5s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .shimmer { animation: none !important; opacity: 0.4; } }
+    </style>
+  </defs>
+  
+  <g transform="translate(0, 0)">
+    <defs>
+      <linearGradient id="rs_0_dark" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="rc_0_dark"><rect width="402" height="112" rx="12"/></clipPath>
+    </defs>
+    <g clip-path="url(#rc_0_dark)">
+      <rect width="402" height="112" fill="#0b1220"/>
+      <rect x="0" y="0" width="160" height="2.5" fill="url(#rs_0_dark)" class="shimmer"/>
+      <text x="20" y="34" fill="#38bdf8" font-size="14.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">AETHER</text>
+      <rect x="342" y="18" width="40" height="19" rx="5" fill="#111b2e" stroke="#1e324a"/>
+      <text x="362" y="31" text-anchor="middle" fill="#7b93ad" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TOP</text>
+      <text x="20" y="62" fill="#7b93ad" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">No description yet — explore the code on GitHub.</text>
+      <circle cx="25" cy="91" r="4.5" fill="#3178c6"/>
+      <text x="36" y="95" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TypeScript</text>
+      <text x="382" y="95" text-anchor="end" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">★ 0</text>
+      <rect x="0.5" y="0.5" width="401" height="111" rx="11.5" fill="none" stroke="#1e324a"/>
+    </g>
+  </g>
+  <g transform="translate(418, 0)">
+    <defs>
+      <linearGradient id="rs_1_dark" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="rc_1_dark"><rect width="402" height="112" rx="12"/></clipPath>
+    </defs>
+    <g clip-path="url(#rc_1_dark)">
+      <rect width="402" height="112" fill="#0b1220"/>
+      <rect x="0" y="0" width="160" height="2.5" fill="url(#rs_1_dark)" class="shimmer"/>
+      <text x="20" y="34" fill="#38bdf8" font-size="14.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">VELORA</text>
+      <rect x="342" y="18" width="40" height="19" rx="5" fill="#111b2e" stroke="#1e324a"/>
+      <text x="362" y="31" text-anchor="middle" fill="#7b93ad" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TOP</text>
+      <text x="20" y="62" fill="#7b93ad" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">No description yet — explore the code on GitHub.</text>
+      <circle cx="25" cy="91" r="4.5" fill="#00B4AB"/>
+      <text x="36" y="95" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Dart</text>
+      <text x="382" y="95" text-anchor="end" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">★ 0</text>
+      <rect x="0.5" y="0.5" width="401" height="111" rx="11.5" fill="none" stroke="#1e324a"/>
+    </g>
+  </g>
+  <g transform="translate(0, 126)">
+    <defs>
+      <linearGradient id="rs_2_dark" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="rc_2_dark"><rect width="402" height="112" rx="12"/></clipPath>
+    </defs>
+    <g clip-path="url(#rc_2_dark)">
+      <rect width="402" height="112" fill="#0b1220"/>
+      <rect x="0" y="0" width="160" height="2.5" fill="url(#rs_2_dark)" class="shimmer"/>
+      <text x="20" y="34" fill="#38bdf8" font-size="14.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">ClickTrace</text>
+      <rect x="342" y="18" width="40" height="19" rx="5" fill="#111b2e" stroke="#1e324a"/>
+      <text x="362" y="31" text-anchor="middle" fill="#7b93ad" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TOP</text>
+      <text x="20" y="62" fill="#7b93ad" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">No description yet — explore the code on GitHub.</text>
+      <circle cx="25" cy="91" r="4.5" fill="#3178c6"/>
+      <text x="36" y="95" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TypeScript</text>
+      <text x="382" y="95" text-anchor="end" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">★ 0</text>
+      <rect x="0.5" y="0.5" width="401" height="111" rx="11.5" fill="none" stroke="#1e324a"/>
+    </g>
+  </g>
+  <g transform="translate(418, 126)">
+    <defs>
+      <linearGradient id="rs_3_dark" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="rc_3_dark"><rect width="402" height="112" rx="12"/></clipPath>
+    </defs>
+    <g clip-path="url(#rc_3_dark)">
+      <rect width="402" height="112" fill="#0b1220"/>
+      <rect x="0" y="0" width="160" height="2.5" fill="url(#rs_3_dark)" class="shimmer"/>
+      <text x="20" y="34" fill="#38bdf8" font-size="14.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Keynest</text>
+      <rect x="342" y="18" width="40" height="19" rx="5" fill="#111b2e" stroke="#1e324a"/>
+      <text x="362" y="31" text-anchor="middle" fill="#7b93ad" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TOP</text>
+      <text x="20" y="62" fill="#7b93ad" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">No description yet — explore the code on GitHub.</text>
+      <circle cx="25" cy="91" r="4.5" fill="#00B4AB"/>
+      <text x="36" y="95" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Dart</text>
+      <text x="382" y="95" text-anchor="end" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">★ 0</text>
+      <rect x="0.5" y="0.5" width="401" height="111" rx="11.5" fill="none" stroke="#1e324a"/>
+    </g>
+  </g>
+</svg>

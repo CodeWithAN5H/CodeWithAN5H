@@ -1,0 +1,30 @@
+name: Generate Cosmic Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate cosmic snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_dots=#e2e8f0,#bae6fd,#38bdf8,#0284c7,#0369a1&color_snake=#0284c7
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_dots=#111c2d,#17324f,#0284c7,#38bdf8,#a5f3fc&color_snake=#38bdf8
+
+      - name: Deploy snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,75 +1,200 @@
-<div align="center" style="margin-bottom: 25px;">
-  <table border="0" style="background-color: #0d1117; border-radius: 8px;">
-    <tr>
-      <td align="center" style="padding: 15px; border: 1px solid #00ff66;">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF66&center=true&vcenter=true&width=550&lines=Deep+diving+into+DSA+%26+Python+fundamentals...;Navigating+the+Class+12+%26+JEE+grind...;Setting+up+the+foundations+for+AI%2FML...;Exploring+Linux+%26+building+habits..." alt="Typing SVG" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-# Hi there, I'm Ansh Singh! 👋
-
-> **High School Student (Class 12) & Aspiring AI/ML Engineer**  
-> *Deep diving into Python fundamentals and navigating Linux, while juggling the JEE grind.*
-
----
-
-### 🚀 About Me
-
-| **Core Focus** | **Details** |
-| :--- | :--- |
-| 🎓 **Status** | Class 12 Student (Science / JEE Track) |
-| 🐍 **Learning** | Python Fundamentals & DSA |
-| 🐧 **Environment** | Ubuntu Linux (Dual-Boot) |
-| 🛠️ **Creative Tools** | DaVinci Resolve & OBS Studio |
-| 🎯 **Target** | B.Tech in AI/ML |
-
----
-
-### 🛠️ Tech & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-000000?style=for-the-badge&logo=davinciresolve&logoColor=white)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-  <!-- Native GitHub Contribution Chart -->
-  <img src="https://ghchart.rshah.org/CodeWithAN5H" alt="Ansh's Github Chart" width="100%" />
-
-  <br /><br />
-
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithAN5H&theme=synthwave&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 💬 Random Coding Quote
+<!--
+  CodeWithAN5H — Minimalist Cosmic Dark (Advanced Animated Edition)
+  All SVGs are dual-theme aware (Dark & Light) via <picture> and auto-refresh via GitHub Actions.
+  Customize copy, links, YouTube channel_id, quotes, and pinned repos in profile_config.json.
+-->
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Quote" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Ansh Singh — Cosmic Header" src="./assets/header-dark.svg" width="100%" />
+  </picture>
 </p>
 
----
-
-### 📫 Connect With Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anshsteller/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/alpha_ansh)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshsingh411k@gmail.com)
-
----
+<!-- Social Links + Visitor Signal Counter (#6) -->
+<p align="center">
+  <a href="https://github.com/CodeWithAN5H?tab=repositories">
+    <img alt="Public Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FCodeWithAN5H&query=%24.public_repos&label=REPOS&style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0f192b&color=0b1220" />
+  </a>
+  <a href="https://www.instagram.com/anshsteller/">
+    <img alt="Instagram" src="https://img.shields.io/badge/INSTAGRAM-0b1220?style=for-the-badge&logo=instagram&logoColor=e4405f&labelColor=0f192b" />
+  </a>
+  <a href="https://discord.com/users/alpha_ansh">
+    <img alt="Discord" src="https://img.shields.io/badge/DISCORD-0b1220?style=for-the-badge&logo=discord&logoColor=5865f2&labelColor=0f192b" />
+  </a>
+  <a href="https://youtube.com/@anshsteller">
+    <img alt="YouTube" src="https://img.shields.io/badge/YOUTUBE-0b1220?style=for-the-badge&logo=youtube&logoColor=f43f5e&labelColor=0f192b" />
+  </a>
+  <a href="https://linkedin.com/in/anshsingh411k">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=0f192b" />
+  </a>
+  <a href="mailto:anshsingh411k@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/EMAIL-0b1220?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=0f192b" />
+  </a>
+  <img alt="Profile Signals" src="https://komarev.com/ghpvc/?username=CodeWithAN5H&label=SIGNALS&color=0284c7&style=for-the-badge&labelColor=0f192b" />
+</p>
 
 <p align="center">
-  <i>⚡ "Consistency beats intensity every single time." — Balancing Class 12 PCM, DSA, and Linux configs.</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `01 // TELEMETRY & ABOUT`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
+    <img alt="Ansh Singh Cosmic Neofetch Telemetry" src="./assets/neofetch-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
+    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `02 // SPOTIFY — NOW PLAYING`
+
+<!--
+  Default: uses auto-updated ./assets/spotify-*.svg (Option B — zero hosting).
+  For TRUE real-time playback (Option A), deploy this repo to Vercel and swap srcset URLs to:
+    https://<your-vercel-app>.vercel.app/api/spotify?theme=dark
+    https://<your-vercel-app>.vercel.app/api/spotify?theme=light
+-->
+<p align="center">
+  <a href="https://open.spotify.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/spotify-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/spotify-light.svg" />
+      <img alt="Spotify Now Playing" src="./assets/spotify-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `03 // LEARNING CONSTELLATION`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/roadmap-light.svg" />
+    <img alt="Learning Constellation Roadmap" src="./assets/roadmap-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
+    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `04 // FEATURED REPOSITORIES`
+
+<p align="center">
+  <a href="https://github.com/CodeWithAN5H?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repos-light.svg" />
+      <img alt="Featured Repositories" src="./assets/repos-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `05 // CREATIVE CORNER & LATEST UPLOAD`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/creative-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/creative-light.svg" />
+    <img alt="Creative Corner — DaVinci Resolve and OBS Studio" src="./assets/creative-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://youtube.com/@anshsteller">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/youtube-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/youtube-light.svg" />
+      <img alt="Latest YouTube Upload" src="./assets/youtube-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
+    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `06 // TRANSMISSION LOG`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img alt="Recent GitHub Activity Log" src="./assets/activity-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `07 // TELEMETRY & LANGUAGE RADAR`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Stats and Language Radar" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### `08 // CONTRIBUTION SNAKE`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeWithAN5H/CodeWithAN5H/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeWithAN5H/CodeWithAN5H/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated Cosmic Contribution Snake" src="https://raw.githubusercontent.com/CodeWithAN5H/CodeWithAN5H/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Cosmic Footer Wave with Daily Quote" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </p>

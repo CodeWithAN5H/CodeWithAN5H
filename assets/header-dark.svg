@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="820" height="230" role="img" aria-label="ANSH SINGH Cosmic Header">
+  <defs>
+    <radialGradient id="neb_dark" cx="50%" cy="90%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050a14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050a14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="met_dark" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f0f8ff" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="hc_dark"><rect width="820" height="230" rx="14"/></clipPath>
+    <style>
+      @keyframes twinkle { 0%, 100% { opacity: .2; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.25); } }
+      @keyframes shoot { 0% { transform: translate(-180px,-60px); opacity: 0; } 6% { opacity: 1; } 22%, 100% { transform: translate(520px,145px); opacity: 0; } }
+      @keyframes beamBreathe { 0%, 100% { opacity: .55; transform: scaleX(.95); } 50% { opacity: .92; transform: scaleX(1.06); } }
+      @keyframes floatUp { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 85% { opacity: .7; } 100% { transform: translateY(-150px); opacity: 0; } }
+      @keyframes orbitSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes roleCycle { 0%, 21% { opacity: 1; transform: translateY(0); } 25%, 96% { opacity: 0; transform: translateY(-8px); } 100% { opacity: 0; transform: translateY(8px); } }
+      @keyframes pulseDot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .45; } }
+      .sa { animation: twinkle 3.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sb { animation: twinkle 4.4s ease-in-out infinite .9s; transform-box: fill-box; transform-origin: center; }
+      .sc { animation: twinkle 5.2s ease-in-out infinite 1.8s; transform-box: fill-box; transform-origin: center; }
+      .m1 { animation: shoot 6.8s ease-out infinite; }
+      .m2 { animation: shoot 9.5s ease-out infinite 3.7s; }
+      .bc { animation: beamBreathe 4.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .mo1 { animation: floatUp 5.2s linear infinite; }
+      .mo2 { animation: floatUp 6.7s linear infinite 1.4s; }
+      .mo3 { animation: floatUp 4.8s linear infinite 2.5s; }
+      .mo4 { animation: floatUp 7.1s linear infinite .7s; }
+      .mo5 { animation: floatUp 5.9s linear infinite 3.2s; }
+      .ocw { animation: orbitSpin 18s linear infinite; transform-origin: 0 0; }
+      .occw { animation: orbitSpin 12s linear infinite reverse; transform-origin: 0 0; }
+      .r1 { animation: roleCycle 12s ease-in-out infinite 0s; opacity: 0; }
+      .r2 { animation: roleCycle 12s ease-in-out infinite 3s; opacity: 0; }
+      .r3 { animation: roleCycle 12s ease-in-out infinite 6s; opacity: 0; }
+      .r4 { animation: roleCycle 12s ease-in-out infinite 9s; opacity: 0; }
+      .pd { animation: pulseDot 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .r1 { opacity: 1 !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#hc_dark)">
+    <rect width="820" height="230" fill="#050a14"/>
+    <rect width="820" height="230" fill="url(#neb_dark)"/>
+    <g fill="#dbeafe">
+      <circle cx="62" cy="36" r="1.5" class="sa"/><circle cx="128" cy="78" r="1.1" class="sb"/>
+      <circle cx="195" cy="28" r="1.7" class="sc"/><circle cx="268" cy="64" r="1" class="sa"/>
+      <circle cx="315" cy="22" r="1.3" class="sb"/><circle cx="520" cy="32" r="1.5" class="sc"/>
+      <circle cx="590" cy="62" r="1.1" class="sa"/><circle cx="645" cy="24" r="1.6" class="sb"/>
+      <circle cx="718" cy="58" r="1.2" class="sc"/><circle cx="768" cy="96" r="1.5" class="sa"/>
+      <circle cx="92" cy="144" r="1.2" class="sc"/><circle cx="732" cy="148" r="1.3" class="sb"/>
+      <circle cx="220" cy="130" r="1" class="sb"/><circle cx="610" cy="126" r="1" class="sa"/>
+    </g>
+    <g class="m1"><line x1="0" y1="0" x2="88" y2="25" stroke="url(#met_dark)" stroke-width="2" stroke-linecap="round"/><circle cx="88" cy="25" r="2.2" fill="#f0f8ff"/></g>
+    <g class="m2"><line x1="220" y1="-10" x2="296" y2="12" stroke="url(#met_dark)" stroke-width="1.6" stroke-linecap="round"/><circle cx="296" cy="12" r="1.8" fill="#38bdf8"/></g>
+    <g transform="translate(410, 128)" opacity="0.34">
+      <ellipse rx="215" ry="52" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="6 10" class="ocw"/>
+      <ellipse rx="270" ry="70" fill="none" stroke="#818cf8" stroke-width=".9" stroke-dasharray="3 12" class="occw"/>
+    </g>
+    <polygon points="355,0 465,0 535,230 285,230" fill="url(#beam_dark)" class="bc"/>
+    <line x1="410" y1="0" x2="410" y2="195" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
+    <g fill="#7dd3fc">
+      <circle cx="378" cy="205" r="2" class="mo1"/><circle cx="436" cy="212" r="1.6" class="mo2"/>
+      <circle cx="404" cy="218" r="2.2" class="mo3"/><circle cx="456" cy="206" r="1.4" class="mo4"/>
+      <circle cx="358" cy="214" r="1.5" class="mo5"/>
+    </g>
+    <g transform="translate(322, 26)">
+      <rect width="176" height="24" rx="12" fill="#0b1728cc" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <circle cx="18" cy="12" r="3.5" fill="#38bdf8" class="pd"/>
+      <circle cx="18" cy="12" r="3" fill="#38bdf8"/>
+      <text x="30" y="16" fill="#7dd3fc" font-size="11" font-weight="600" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">STILL LEARNING</text>
+    </g>
+    <text x="410" y="106" text-anchor="middle" fill="#f0f8ff" font-size="40" font-weight="800" letter-spacing="8" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">ANSH SINGH</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="500" text-anchor="middle">
+      <text x="410" y="140" fill="#7dd3fc" class="r1">▸ Python Learner &amp; Problem Solver</text>
+      <text x="410" y="140" fill="#7dd3fc" class="r2">▸ Ubuntu Linux Dual-Boot Explorer</text>
+      <text x="410" y="140" fill="#7dd3fc" class="r3">▸ DaVinci Resolve &amp; OBS Creator</text>
+      <text x="410" y="140" fill="#7dd3fc" class="r4">▸ Aspiring AI / ML Engineer</text>
+    </g>
+    <line x1="0" y1="184" x2="820" y2="184" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="410" y="210" text-anchor="middle" fill="#7b93ad" font-size="11.5" letter-spacing="1.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">@CodeWithAN5H · 17 REPOS · LIVE PROFILE</text>
+    <rect x="0.5" y="0.5" width="819" height="229" rx="13.5" fill="none" stroke="#1e324a"/>
+  </g>
+</svg>

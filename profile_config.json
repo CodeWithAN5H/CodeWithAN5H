@@ -1,0 +1,81 @@
+{
+  "username": "CodeWithAN5H",
+  "name": "Ansh Singh",
+  "badge_status": "STILL LEARNING",
+  "subtitle": "@CodeWithAN5H · python · linux · creative craft",
+  "hero_roles": [
+    "▸ Python Learner & Problem Solver",
+    "▸ Ubuntu Linux Dual-Boot Explorer",
+    "▸ DaVinci Resolve & OBS Creator",
+    "▸ Aspiring AI / ML Engineer"
+  ],
+  "neofetch": {
+    "os": "Ubuntu Linux (Dual-Boot)",
+    "status": "Still learning · building step by step",
+    "tools": "Python · Git · DaVinci Resolve · OBS Studio",
+    "goal": "B.Tech in AI / ML · strong fundamentals",
+    "bars": [
+      { "label": "PYTHON", "percent": 68, "color": "accent" },
+      { "label": "LINUX", "percent": 62, "color": "accent2" },
+      { "label": "VIDEO", "percent": 76, "color": "success" }
+    ]
+  },
+  "show_roadmap": true,
+  "show_activity_log": true,
+  "roadmap_nodes": [
+    { "label": "Ubuntu & Git", "status": "done" },
+    { "label": "Python Core", "status": "active" },
+    { "label": "DSA Basics", "status": "active" },
+    { "label": "NumPy / Pandas", "status": "next" },
+    { "label": "AI / ML & PyTorch", "status": "next" }
+  ],
+  "featured_repos": [],
+  "creative": {
+    "title": "Creative Corner — Editing & Capture Pipeline",
+    "subtitle": "DaVinci Resolve (color · pacing · cuts)  +  OBS Studio (recording · scenes)",
+    "suite": "DaVinci Resolve",
+    "focus": "Clean tech visuals",
+    "rec_label": "OBS REC READY"
+  },
+  "youtube": {
+    "channel_id": "",
+    "channel_url": "https://youtube.com/@anshsteller",
+    "fallback_title": "Latest Video — Set YouTube channel_id",
+    "fallback_subtitle": "Auto-syncs thumbnail & title via RSS (no API key needed)"
+  },
+  "spotify": {
+    "mode": "actions_fallback",
+    "serverless_url": "",
+    "profile_url": "https://open.spotify.com/",
+    "idle_title": "Connect Spotify to show live tracks",
+    "idle_subtitle": "See SETUP.md to connect Vercel or Actions"
+  },
+  "social_links": [
+    { "label": "YouTube", "url": "https://youtube.com/@anshsteller", "color": "#f43f5e", "logo": "youtube" },
+    { "label": "Instagram", "url": "https://www.instagram.com/anshsteller/", "color": "#e4405f", "logo": "instagram" },
+    { "label": "Discord", "url": "https://discord.com/users/alpha_ansh", "color": "#5865f2", "logo": "discord" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/anshsingh411k", "color": "#0a66c2", "logo": "linkedin" },
+    { "label": "Email", "url": "mailto:anshsingh411k@gmail.com", "color": "#34d399", "logo": "gmail" }
+  ],
+  "visitor_counter": {
+    "enabled": true,
+    "label": "SIGNALS",
+    "color": "0284c7",
+    "style": "for-the-badge"
+  },
+  "daily_quotes": [
+    "Small daily commits compound into extraordinary systems.",
+    "First make it work, then make it right, then make it fast.",
+    "Consistency beats intensity when learning something hard.",
+    "Every expert in AI/ML once struggled with Python loops.",
+    "Document the journey — your future self will thank you.",
+    "Good code reads like clarity; great edits feel effortless.",
+    "Linux teaches you how computers actually breathe.",
+    "Ship small, learn loud, stay curious.",
+    "Debugging is just detective work with better coffee.",
+    "Build projects slightly beyond what feels comfortable.",
+    "A clean README is a handshake to every future collaborator.",
+    "Progress is quiet until you zoom out a year."
+  ],
+  "footer_tagline": "THANKS FOR VISITING · KEEP LEARNING & SHIPPING"
+}

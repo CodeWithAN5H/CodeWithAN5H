@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 144" width="820" height="144" role="img" aria-label="GitHub Telemetry and Language Radar">
+  <defs>
+    <clipPath id="lbar_dark"><rect x="578" y="62" width="222" height="10" rx="5"/></clipPath>
+  </defs>
+  <!-- Panel 1: Stats -->
+  <rect x="0.5" y="0.5" width="262" height="143" rx="12" fill="#0b1220" stroke="#1e324a"/>
+  <text x="20" y="30" fill="#38bdf8" font-size="12.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">GitHub Telemetry</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <text x="20" y="58" fill="#7b93ad">Public Repos</text><text x="242" y="58" text-anchor="end" fill="#e6f1fb">17</text>
+    <text x="20" y="80" fill="#7b93ad">Total Stars</text><text x="242" y="80" text-anchor="end" fill="#e6f1fb">0</text>
+    <text x="20" y="102" fill="#7b93ad">Followers</text><text x="242" y="102" text-anchor="end" fill="#e6f1fb">1</text>
+    <text x="20" y="124" fill="#7b93ad">Recent Commits</text><text x="242" y="124" text-anchor="end" fill="#e6f1fb">21</text>
+  </g>
+  <!-- Panel 2: Sync Status -->
+  <rect x="279.5" y="0.5" width="261" height="143" rx="12" fill="#0b1220" stroke="#1e324a"/>
+  <text x="410" y="30" text-anchor="middle" fill="#818cf8" font-size="12.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">Live Profile Engine</text>
+  <text x="410" y="76" text-anchor="middle" fill="#38bdf8" font-size="24" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SYNCED</text>
+  <text x="410" y="102" text-anchor="middle" fill="#7b93ad" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Updated 2026-12-31 UTC</text>
+  <text x="410" y="122" text-anchor="middle" fill="#7b93ad" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Self-hosted · zero downtime</text>
+  <!-- Panel 3: Language Radar -->
+  <rect x="558.5" y="0.5" width="261" height="143" rx="12" fill="#0b1220" stroke="#1e324a"/>
+  <text x="578" y="30" fill="#38bdf8" font-size="12.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">Language Radar</text>
+  <rect x="578" y="62" width="222" height="10" rx="5" fill="#17253a"/>
+  <g clip-path="url(#lbar_dark)"><rect x="578.0" y="62" width="126.5" height="10" fill="#00B4AB"/><rect x="704.5" y="62" width="64.4" height="10" fill="#3178c6"/><rect x="768.9" y="62" width="15.5" height="10" fill="#e34c26"/><rect x="784.5" y="62" width="15.5" height="10" fill="#3572A5"/></g>
+  <circle cx="582" cy="92" r="3.5" fill="#00B4AB"/><text x="592" y="96" fill="#7b93ad" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Dart 57%</text><circle cx="698" cy="92" r="3.5" fill="#3178c6"/><text x="708" y="96" fill="#7b93ad" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TypeScript 29%</text><circle cx="582" cy="112" r="3.5" fill="#e34c26"/><text x="592" y="116" fill="#7b93ad" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">HTML 7%</text><circle cx="698" cy="112" r="3.5" fill="#3572A5"/><text x="708" y="116" fill="#7b93ad" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Python 7%</text>
+</svg>
