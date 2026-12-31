@@ -3,11 +3,10 @@
 Everything in this repo is ready to push to `github.com/CodeWithAN5H/CodeWithAN5H`.
 
 ## 1. Push to GitHub
+This branch is cleanly layered on top of your existing `main` commit (preserving your Jekyll site files: `_config.yml`, `index.html`, `about.html`, `projects.html`, `contact.html`, `_data`, `_projects`, and `assets/css|images|js`).
 ```bash
-git remote add origin https://github.com/CodeWithAN5H/CodeWithAN5H.git
-git push -u origin main --force
+git push origin main
 ```
-*(Or copy the files into your existing repo clone and commit normally.)*
 
 ## 2. Enable GitHub Actions (required for live stats, YouTube RSS, daily quotes & cyan Snake)
 1. Open **Repo Settings → Actions → General → Workflow permissions**.
