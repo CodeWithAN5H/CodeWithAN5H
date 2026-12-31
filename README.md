@@ -61,27 +61,7 @@
   </picture>
 </p>
 
-### `02 // SPOTIFY — NOW PLAYING`
-
-<p align="center">
-  <a href="https://open.spotify.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://codewithan5h.vercel.app/api/spotify?theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://codewithan5h.vercel.app/api/spotify?theme=light" />
-      <img alt="Spotify Now Playing" src="https://codewithan5h.vercel.app/api/spotify?theme=dark" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
-### `03 // LEARNING CONSTELLATION`
+### `02 // LEARNING CONSTELLATION`
 
 <p align="center">
   <picture>
@@ -93,13 +73,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
-    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
   </picture>
 </p>
 
-### `04 // FEATURED REPOSITORIES`
+### `03 // FEATURED REPOSITORIES`
 
 <p align="center">
   <a href="https://github.com/CodeWithAN5H?tab=repositories">
@@ -113,13 +93,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
+    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
   </picture>
 </p>
 
-### `05 // CREATIVE CORNER & LATEST UPLOAD`
+### `04 // CREATIVE CORNER & LATEST UPLOAD`
 
 <p align="center">
   <picture>
@@ -141,13 +121,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
-    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
   </picture>
 </p>
 
-### `06 // TRANSMISSION LOG`
+### `05 // TRANSMISSION LOG`
 
 <p align="center">
   <picture>
@@ -159,13 +139,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-slow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-slow-light.svg" />
+    <img alt="" src="./assets/divider-slow-dark.svg" width="100%" />
   </picture>
 </p>
 
-### `07 // TELEMETRY & LANGUAGE RADAR`
+### `06 // TELEMETRY & LANGUAGE RADAR`
 
 <p align="center">
   <picture>
@@ -175,7 +155,7 @@
   </picture>
 </p>
 
-### `08 // CONTRIBUTION SNAKE`
+### `07 // CONTRIBUTION SNAKE`
 
 <p align="center">
   <picture>

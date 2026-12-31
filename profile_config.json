@@ -43,13 +43,6 @@
     "fallback_title": "Zuno Plays on YouTube",
     "fallback_subtitle": "Auto-syncs latest upload thumbnail & title via RSS"
   },
-  "spotify": {
-    "mode": "vercel",
-    "serverless_url": "https://codewithan5h.vercel.app/api/spotify",
-    "profile_url": "https://open.spotify.com/",
-    "idle_title": "Nothing playing right now",
-    "idle_subtitle": "Listening radar standing by"
-  },
   "social_links": [
     { "label": "YouTube", "url": "https://www.youtube.com/@Zuno_Playss", "color": "#f43f5e", "logo": "youtube" },
     { "label": "Instagram", "url": "https://www.instagram.com/anshsteller/", "color": "#e4405f", "logo": "instagram" },

@@ -5,7 +5,6 @@ Pure Python 3.12 standard library — zero pip dependencies required.
 Reads configuration from profile_config.json and enriches SVGs with live data from:
   - GitHub REST API (profile stats, top repos, language mix, recent events)
   - YouTube public RSS feed (latest upload thumbnail + title, no API key needed)
-  - Spotify Web API (optional Option B scheduled sync via env vars)
 
 Falls back gracefully when running offline or without credentials.
 """
@@ -61,7 +60,6 @@ PALETTES = {
         "accent2": "#818cf8",
         "success": "#34d399",
         "danger": "#f43f5e",
-        "spotify": "#1DB954",
         "track": "#17253a",
         "pill_bg": "#0b1728cc",
         "star": "#dbeafe",
@@ -91,7 +89,6 @@ PALETTES = {
         "accent2": "#4f46e5",
         "success": "#059669",
         "danger": "#e11d48",
-        "spotify": "#16a34a",
         "track": "#e2e8f0",
         "pill_bg": "#ffffffcc",
         "star": "#0284c7",
@@ -215,7 +212,7 @@ def fetch_github_data(username: str, featured_overrides: list[str]) -> dict:
         "events": [
             ("PUSH", f"{username}/{username}", "refresh cosmic profile SVGs", "today", "accent"),
             ("REPO", f"{username}", "awaiting live GitHub API sync", "auto", "accent2"),
-            ("SYNC", "youtube + spotify", "ready for channel_id & token", "idle", "success"),
+            ("SYNC", "youtube rss", "auto-syncs latest upload", "idle", "success"),
         ],
     }
 
@@ -406,82 +403,6 @@ def fetch_youtube_latest(yt_cfg: dict) -> dict:
         return fallback
 
 
-def fetch_spotify_track(sp_cfg: dict) -> dict:
-    """Optional Option B Spotify fetcher using GitHub Actions secrets."""
-    cid = os.environ.get("SPOTIFY_CLIENT_ID", "").strip()
-    csec = os.environ.get("SPOTIFY_CLIENT_SECRET", "").strip()
-    rtok = os.environ.get("SPOTIFY_REFRESH_TOKEN", "").strip()
-    fallback = {
-        "live": False,
-        "playing": False,
-        "title": sp_cfg.get("idle_title") or "Connect Spotify to show live tracks",
-        "artist": sp_cfg.get("idle_subtitle") or "Run scripts/get_spotify_token.py locally — see SETUP.md",
-        "url": sp_cfg.get("profile_url") or "https://open.spotify.com/",
-        "art_uri": None,
-        "progress": 1.0,
-    }
-    if not (cid and csec and rtok):
-        return fallback
-
-    try:
-        auth_b64 = base64.b64encode(f"{cid}:{csec}".encode("utf-8")).decode("ascii")
-        data = urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": rtok}).encode("utf-8")
-        tok_req = urllib.request.Request(
-            "https://accounts.spotify.com/api/token",
-            data=data,
-            headers={
-                "Authorization": f"Basic {auth_b64}",
-                "Content-Type": "application/x-www-form-urlencoded",
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(tok_req, timeout=12) as resp:
-            access_token = json.loads(resp.read().decode("utf-8"))["access_token"]
-
-        sp_headers = {"Authorization": f"Bearer {access_token}"}
-        req_now = urllib.request.Request("https://api.spotify.com/v1/me/player/currently-playing", headers=sp_headers)
-        with urllib.request.urlopen(req_now, timeout=12) as resp:
-            if resp.status == 200:
-                payload = json.loads(resp.read().decode("utf-8"))
-                item = payload.get("item")
-                if item:
-                    artists = ", ".join(a["name"] for a in item.get("artists", [])) or "Unknown Artist"
-                    images = (item.get("album") or {}).get("images") or []
-                    art_url = images[-1]["url"] if images else ""
-                    dur = max(1, int(item.get("duration_ms") or 1))
-                    prog = min(1.0, max(0.05, int(payload.get("progress_ms") or 0) / dur))
-                    return {
-                        "live": True,
-                        "playing": bool(payload.get("is_playing")),
-                        "title": item.get("name", "Unknown Track"),
-                        "artist": artists,
-                        "url": (item.get("external_urls") or {}).get("spotify", fallback["url"]),
-                        "art_uri": fetch_image_data_uri(art_url),
-                        "progress": prog,
-                    }
-
-        # Fallback to recently played
-        recent = http_get_json("https://api.spotify.com/v1/me/player/recently-played?limit=1", headers=sp_headers)
-        items = recent.get("items") or []
-        if items:
-            item = items[0].get("track") or {}
-            artists = ", ".join(a["name"] for a in item.get("artists", [])) or "Unknown Artist"
-            images = (item.get("album") or {}).get("images") or []
-            art_url = images[-1]["url"] if images else ""
-            return {
-                "live": True,
-                "playing": False,
-                "title": item.get("name", "Recently Played"),
-                "artist": artists,
-                "url": (item.get("external_urls") or {}).get("spotify", fallback["url"]),
-                "art_uri": fetch_image_data_uri(art_url),
-                "progress": 1.0,
-            }
-    except Exception as exc:
-        print(f"[warn] Spotify fetch skipped/failed ({exc}); using standby card.")
-    return fallback
-
-
 # ======================== SVG BUILDERS ========================
 
 def make_header_svg(cfg: dict, gh: dict, theme: str) -> str:
@@ -669,83 +590,6 @@ def make_neofetch_svg(cfg: dict, gh: dict, theme: str) -> str:
       {''.join(bar_svg)}
     </g>
     <rect x="0.5" y="0.5" width="819" height="227" rx="11.5" fill="none" stroke="{p['border']}"/>
-  </g>
-</svg>
-"""
-
-
-def make_spotify_svg(sp: dict, theme: str) -> str:
-    p = PALETTES[theme]
-    playing = bool(sp.get("playing"))
-    active = bool(sp.get("live")) and playing
-    accent = p["spotify"] if active else p["muted"]
-    status_label = "NOW PLAYING ON SPOTIFY" if active else ("LAST PLAYED ON SPOTIFY" if sp.get("live") else "SPOTIFY · STANDBY")
-    right_label = "LIVE" if active else ("RECENT" if sp.get("live") else "SETUP")
-    title = esc(clip_text(sp.get("title", "No track playing"), 36))
-    artist = esc(clip_text(sp.get("artist", "Connect Spotify — see SETUP.md"), 46))
-    prog = float(sp.get("progress", 1.0 if not active else 0.35))
-
-    eq_bars = []
-    for i in range(16):
-        h = (10 + ((i * 13) % 18)) if active else 5
-        dur = [1.2, 0.9, 1.4, 1.05, 1.3][i % 5]
-        delay = [0.0, 0.2, 0.45, 0.1, 0.35][i % 5]
-        cls = f'style="transform-box:fill-box;transform-origin:center bottom;animation:eqb {dur}s ease-in-out infinite {delay}s"' if active else ""
-        eq_bars.append(f'<rect x="{608 + i * 11}" y="{86 - h}" width="5.5" height="{h}" rx="2.75" fill="{accent}" opacity="{"0.92" if active else "0.45"}" {cls}/>')
-
-    art_uri = sp.get("art_uri")
-    if art_uri:
-        disc_inner = (
-            f'<clipPath id="spArt_{theme}"><circle cx="68" cy="66" r="42"/></clipPath>'
-            f'<circle cx="68" cy="66" r="44" fill="none" stroke="{accent}" stroke-width="2" stroke-opacity="0.75"/>'
-            f'<g class="{"vspin" if active else ""}"><image href="{art_uri}" x="26" y="24" width="84" height="84" clip-path="url(#spArt_{theme})" preserveAspectRatio="xMidYMid slice"/><circle cx="68" cy="66" r="8" fill="{p["card"]}"/></g>'
-        )
-    else:
-        disc_inner = (
-            f'<g transform="translate(68,66)"><g class="{"vspin" if active else ""}">'
-            f'<circle r="44" fill="url(#dgrad_{theme})" stroke="{accent}" stroke-width="1.8" stroke-opacity="0.75"/>'
-            f'<circle r="34" fill="none" stroke="{p["accent"]}" stroke-opacity="0.24" stroke-width="1"/>'
-            f'<circle r="24" fill="none" stroke="{p["accent"]}" stroke-opacity="0.24" stroke-width="1"/>'
-            f'<circle r="15" fill="{accent}" fill-opacity="0.9"/>'
-            f'<line x1="0" y1="-44" x2="0" y2="-32" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>'
-            f'<circle r="5" fill="{p["card"]}"/></g></g>'
-        )
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 132" width="820" height="132" role="img" aria-label="Spotify status card">
-  <defs>
-    <radialGradient id="spg_{theme}" cx="12%" cy="50%" r="40%">
-      <stop offset="0%" stop-color="{p['spotify'] if active else p['accent']}" stop-opacity="{p['glow_op']}"/>
-      <stop offset="100%" stop-color="{p['card']}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="dgrad_{theme}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="{p['accent']}"/>
-    </linearGradient>
-    <clipPath id="spc_{theme}"><rect width="820" height="132" rx="12"/></clipPath>
-    <style>
-      @keyframes vspin {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
-      @keyframes eqb {{ 0%, 100% {{ transform: scaleY(.32); }} 50% {{ transform: scaleY(1); }} }}
-      @keyframes pld {{ 0%, 100% {{ transform: scale(1); opacity: 1; }} 50% {{ transform: scale(1.65); opacity: .4; }} }}
-      @keyframes prog {{ 0% {{ transform: scaleX({prog:.2f}); }} 100% {{ transform: scaleX(0.98); }} }}
-      .vspin {{ animation: vspin 8s linear infinite; transform-box: fill-box; transform-origin: center; }}
-      .ld {{ animation: pld 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
-      .pf {{ animation: prog 22s linear infinite; transform-box: fill-box; transform-origin: left center; }}
-      @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
-    </style>
-  </defs>
-  <g clip-path="url(#spc_{theme})">
-    <rect width="820" height="132" fill="{p['card']}"/>
-    <rect width="820" height="132" fill="url(#spg_{theme})"/>
-    {disc_inner}
-    <circle cx="136" cy="34" r="3.5" fill="{accent}" class="{"ld" if active else ""}"/>
-    <circle cx="136" cy="34" r="3" fill="{accent}"/>
-    <text x="148" y="38" fill="{accent}" font-size="11" font-weight="700" letter-spacing="1.4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{status_label}</text>
-    <text x="786" y="38" text-anchor="end" fill="{p['muted']}" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{right_label}</text>
-    <text x="132" y="68" fill="{p['fg']}" font-size="19" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">{title}</text>
-    <text x="132" y="90" fill="{p['muted']}" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{artist}</text>
-    {''.join(eq_bars)}
-    <rect x="132" y="106" width="654" height="5" rx="2.5" fill="{p['track']}"/>
-    <rect x="132" y="106" width="654" height="5" rx="2.5" fill="{accent}" opacity="{"0.95" if active else "0.45"}" class="{"pf" if active else ""}" style="{'' if active else f'transform:scaleX({prog:.2f});transform-origin:left center;'}"/>
-    <rect x="0.5" y="0.5" width="819" height="131" rx="11.5" fill="none" stroke="{p['border']}"/>
   </g>
 </svg>
 """
@@ -1044,14 +888,12 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     gh = fetch_github_data(username, cfg.get("featured_repos") or [])
     yt = fetch_youtube_latest(cfg.get("youtube") or {})
-    sp = fetch_spotify_track(cfg.get("spotify") or {})
 
     for theme in ("dark", "light"):
         (ASSETS_DIR / f"header-{theme}.svg").write_text(make_header_svg(cfg, gh, theme), encoding="utf-8")
         (ASSETS_DIR / f"divider-{theme}.svg").write_text(make_divider_svg(theme, slow=False), encoding="utf-8")
         (ASSETS_DIR / f"divider-slow-{theme}.svg").write_text(make_divider_svg(theme, slow=True), encoding="utf-8")
         (ASSETS_DIR / f"neofetch-{theme}.svg").write_text(make_neofetch_svg(cfg, gh, theme), encoding="utf-8")
-        (ASSETS_DIR / f"spotify-{theme}.svg").write_text(make_spotify_svg(sp, theme), encoding="utf-8")
         (ASSETS_DIR / f"roadmap-{theme}.svg").write_text(make_roadmap_svg(cfg, theme), encoding="utf-8")
         (ASSETS_DIR / f"repos-{theme}.svg").write_text(make_repos_svg(gh, theme), encoding="utf-8")
         (ASSETS_DIR / f"creative-{theme}.svg").write_text(make_creative_svg(cfg, theme), encoding="utf-8")
@@ -1065,11 +907,9 @@ def main() -> None:
         "github_live": gh["live"],
         "youtube_live": yt["live"],
         "youtube_url": yt["url"],
-        "spotify_live": sp["live"],
-        "spotify_url": sp["url"],
     }
     (ASSETS_DIR / "latest_meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
-    print(f"Generated 24 SVG assets + latest_meta.json (github_live={gh['live']}, yt_live={yt['live']}, sp_live={sp['live']})")
+    print(f"Generated 22 SVG assets + latest_meta.json (github_live={gh['live']}, yt_live={yt['live']})")
 
 
 if __name__ == "__main__":
