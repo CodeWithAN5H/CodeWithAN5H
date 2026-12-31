@@ -63,18 +63,12 @@
 
 ### `02 // SPOTIFY — NOW PLAYING`
 
-<!--
-  Default: uses auto-updated ./assets/spotify-*.svg (Option B — zero hosting).
-  For TRUE real-time playback (Option A), deploy this repo to Vercel and swap srcset URLs to:
-    https://<your-vercel-app>.vercel.app/api/spotify?theme=dark
-    https://<your-vercel-app>.vercel.app/api/spotify?theme=light
--->
 <p align="center">
   <a href="https://open.spotify.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/spotify-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/spotify-light.svg" />
-      <img alt="Spotify Now Playing" src="./assets/spotify-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://codewithan5h.vercel.app/api/spotify?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://codewithan5h.vercel.app/api/spotify?theme=light" />
+      <img alt="Spotify Now Playing" src="https://codewithan5h.vercel.app/api/spotify?theme=dark" width="100%" />
     </picture>
   </a>
 </p>
