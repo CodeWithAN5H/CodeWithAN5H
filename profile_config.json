@@ -38,10 +38,10 @@
     "rec_label": "OBS REC READY"
   },
   "youtube": {
-    "channel_id": "",
-    "channel_url": "https://youtube.com/@anshsteller",
-    "fallback_title": "Latest Video — Set YouTube channel_id",
-    "fallback_subtitle": "Auto-syncs thumbnail & title via RSS (no API key needed)"
+    "channel_id": "UCKbKRDsKpgcnUkgwF6B_UrQ",
+    "channel_url": "https://www.youtube.com/@Zuno_Playss",
+    "fallback_title": "Zuno Plays on YouTube",
+    "fallback_subtitle": "Auto-syncs latest upload thumbnail & title via RSS"
   },
   "spotify": {
     "mode": "actions_fallback",
@@ -51,7 +51,7 @@
     "idle_subtitle": "See SETUP.md to connect Vercel or Actions"
   },
   "social_links": [
-    { "label": "YouTube", "url": "https://youtube.com/@anshsteller", "color": "#f43f5e", "logo": "youtube" },
+    { "label": "YouTube", "url": "https://www.youtube.com/@Zuno_Playss", "color": "#f43f5e", "logo": "youtube" },
     { "label": "Instagram", "url": "https://www.instagram.com/anshsteller/", "color": "#e4405f", "logo": "instagram" },
     { "label": "Discord", "url": "https://discord.com/users/alpha_ansh", "color": "#5865f2", "logo": "discord" },
     { "label": "LinkedIn", "url": "https://linkedin.com/in/anshsingh411k", "color": "#0a66c2", "logo": "linkedin" },

@@ -23,7 +23,7 @@
   <a href="https://discord.com/users/alpha_ansh">
     <img alt="Discord" src="https://img.shields.io/badge/DISCORD-0b1220?style=for-the-badge&logo=discord&logoColor=5865f2&labelColor=0f192b" />
   </a>
-  <a href="https://youtube.com/@anshsteller">
+  <a href="https://www.youtube.com/@Zuno_Playss">
     <img alt="YouTube" src="https://img.shields.io/badge/YOUTUBE-0b1220?style=for-the-badge&logo=youtube&logoColor=f43f5e&labelColor=0f192b" />
   </a>
   <a href="https://linkedin.com/in/anshsingh411k">
@@ -136,7 +136,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/@anshsteller">
+  <a href="https://www.youtube.com/@Zuno_Playss">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/youtube-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/youtube-light.svg" />
