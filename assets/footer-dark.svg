@@ -12,7 +12,7 @@
     <rect width="820" height="112" fill="#070d18"/>
     <g class="w1" opacity="0.28"><path d="M0,58 C102,28 205,88 308,58 C410,28 512,88 615,58 C718,28 820,88 922,58 C1025,28 1128,88 1230,58 L1230,112 L0,112 Z" fill="#38bdf8"/></g>
     <g class="w2" opacity="0.22"><path d="M0,68 C102,92 205,38 308,68 C410,92 512,38 615,68 C718,92 820,38 922,68 C1025,92 1128,38 1230,68 L1230,112 L0,112 Z" fill="#818cf8"/></g>
-    <text x="410" y="34" text-anchor="middle" fill="#e6f1fb" font-size="13" font-style="italic" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">&quot;First make it work, then make it right, then make it fast.&quot;</text>
+    <text x="410" y="34" text-anchor="middle" fill="#e6f1fb" font-size="13" font-style="italic" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">&quot;Consistency beats intensity when learning something hard.&quot;</text>
     <text x="410" y="54" text-anchor="middle" fill="#38bdf8" font-size="10.5" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">DAILY COSMIC BYTE · ROTATES VIA GITHUB ACTIONS</text>
     <text x="410" y="92" text-anchor="middle" fill="#7b93ad" font-size="11" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">THANKS FOR VISITING · KEEP LEARNING &amp; SHIPPING</text>
     <rect x="0.5" y="0.5" width="819" height="111" rx="11.5" fill="none" stroke="#1e324a"/>
